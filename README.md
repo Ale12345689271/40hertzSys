@@ -31,7 +31,7 @@ Instala Termux desde **F-Droid** o desde su GitHub (la versión de Play Store es
 ```bash
 pkg update -y && pkg upgrade -y
 pkg install -y git
-git clone https://github.com/Skl-carajo/40hertzSys.git
+git clone https://github.com/Ale12345689271/40hertzSys.git
 cd 40hertz
 bash install.sh
 npm start
