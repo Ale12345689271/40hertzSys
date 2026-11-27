@@ -1,0 +1,12 @@
+{
+  "name": "40hertz",
+  "version": "1.0.0",
+  "description": "40hertz: bot de WhatsApp para crear stickers con audio (Termux/Ubuntu)",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "pino": "^9.0.0"
+  }
+}
